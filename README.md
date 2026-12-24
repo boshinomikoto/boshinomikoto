@@ -1,32 +1,38 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=34&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=60&lines=Reinhard;C+%2F+C%2B%2B+%2F+C%23+Developer;Linux+%26+Networking" alt="REINHARD" />
-</p>
-<p align="center">
-  <b>C · C++ · Go Developer</b><br/>
-  Software development · Linux · Networking · Game development
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC" />
-  <img src="https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus&logoColor=659AD2" />
-  <img src="https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=9B4F96" />
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624" />
-</p>
-<p align="center">
-  <a href="https://www.youtube.com/@boshinomikoto7486"><img src="https://img.shields.io/badge/YouTube-1E1E1E?style=for-the-badge&logo=youtube&logoColor=FF0000" /></a>
-  <a href="https://www.tiktok.com/@reinhard1526?_r=1&_t=ZS-9AFuGVm9hu0"><img src="https://img.shields.io/badge/TikTok-1E1E1E?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-  <a href="https://www.reddit.com/user/Front_Gur_5972/"><img src="https://img.shields.io/badge/Reddit-1E1E1E?style=for-the-badge&logo=reddit&logoColor=FF4500" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=34&amp;duration=3000&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=60&amp;lines=Reinhard;C+%2F+C%2B%2B+%2F+Go+Developer;Linux+%26+Networking" alt="Reinhard — C, C++ and Go Developer" />
 </p>
 
-<br/>
+<p align="center">
+  <b>C · C++ · Go Developer</b><br />
+  Software development · Linux · Networking · Game development
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-0D1117?style=flat-square&amp;logo=c&amp;logoColor=A8B9CC" alt="C" />
+  <img src="https://img.shields.io/badge/C++-0D1117?style=flat-square&amp;logo=cplusplus&amp;logoColor=659AD2" alt="C++" />
+  <img src="https://img.shields.io/badge/Go-0D1117?style=flat-square&amp;logo=go&amp;logoColor=00ADD8" alt="Go" />
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" alt="Linux" />
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@boshinomikoto7486"><img src="https://img.shields.io/badge/YouTube-1E1E1E?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF0000" alt="YouTube" /></a>
+  <a href="https://www.tiktok.com/@reinhard1526?_r=1&amp;_t=ZS-9AFuGVm9hu0"><img src="https://img.shields.io/badge/TikTok-1E1E1E?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.reddit.com/user/Front_Gur_5972/"><img src="https://img.shields.io/badge/Reddit-1E1E1E?style=for-the-badge&amp;logo=reddit&amp;logoColor=FF4500" alt="Reddit" /></a>
+</p>
 
 ### About
 
-Student and software developer working with C, C++ and C#. I enjoy building complete, working projects, from desktop applications and tools to games, and I learn best by doing.
+I'm a computer science student. Most of my code these days is in Go, and I'm working through the basics of computer networking.
 
-- **Interests:** Linux, application development for Linux, computer networks, game development
-- **Currently exploring:** Linux tooling and networking fundamentals
+Outside of class, I build tools and apps for Linux and make games in C++. Some of the things I've built include a console shell in C, a 2D space shooter, and a 3D scene viewer. I also work on low-level C++ projects every now and then.
 
-<br/>
+### Projects
+
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| [**Space Arcade**](https://github.com/boshinomikoto/CosmoRunnerSFML) | 2D arcade space shooter | `C++` · `SFML` |
+| [**Scene Viewer**](https://github.com/boshinomikoto/MDLViewer) | Static 3D scene viewer | `C++` · `Urho3D` |
+| [**Shell**](https://github.com/boshinomikoto/cross-platform-mini-shell) | Cross-platform console shell | `C` |
 
 ### Tech Stack
 
@@ -34,58 +40,45 @@ Student and software developer working with C, C++ and C#. I enjoy building comp
   <tr>
     <td><b>Languages</b></td>
     <td>
-      <img src="https://img.shields.io/badge/C-1E1E1E?style=for-the-badge&logo=c&logoColor=A8B9CC" />
-      <img src="https://img.shields.io/badge/C++-1E1E1E?style=for-the-badge&logo=cplusplus&logoColor=659AD2" />
-      <img src="https://img.shields.io/badge/C%23-1E1E1E?style=for-the-badge&logo=dotnet&logoColor=9B4F96" />
-      <img src="https://img.shields.io/badge/Python-1E1E1E?style=for-the-badge&logo=python&logoColor=FFD43B" />
-      <img src="https://img.shields.io/badge/NASM_x86--64-1E1E1E?style=for-the-badge&logo=intel&logoColor=0071C5" />
+      <img src="https://img.shields.io/badge/C-1E1E1E?style=for-the-badge&amp;logo=c&amp;logoColor=A8B9CC" alt="C" />
+      <img src="https://img.shields.io/badge/C++-1E1E1E?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=659AD2" alt="C++" />
+      <img src="https://img.shields.io/badge/C%23-1E1E1E?style=for-the-badge&amp;logo=dotnet&amp;logoColor=9B4F96" alt="C#" />
+      <img src="https://img.shields.io/badge/Go-1E1E1E?style=for-the-badge&amp;logo=go&amp;logoColor=00ADD8" alt="Go" />
+      <img src="https://img.shields.io/badge/Python-1E1E1E?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python" />
+      <img src="https://img.shields.io/badge/NASM_x86--64-1E1E1E?style=for-the-badge&amp;logo=intel&amp;logoColor=0071C5" alt="NASM x86-64" />
     </td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-1E1E1E?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-    </td>
+    <td><img src="https://img.shields.io/badge/MySQL-1E1E1E?style=for-the-badge&amp;logo=mysql&amp;logoColor=4479A1" alt="MySQL" /></td>
   </tr>
   <tr>
-    <td><b>Libraries & Engines</b></td>
+    <td><b>Libraries &amp; Engines</b></td>
     <td>
-      <img src="https://img.shields.io/badge/SFML-1E1E1E?style=for-the-badge&logo=sfml&logoColor=8CC445" />
-      <img src="https://img.shields.io/badge/Urho3D-1E1E1E?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/Unreal_Engine-1E1E1E?style=for-the-badge&logo=unrealengine&logoColor=white" />
+      <img src="https://img.shields.io/badge/SFML-1E1E1E?style=for-the-badge&amp;logo=sfml&amp;logoColor=8CC445" alt="SFML" />
+      <img src="https://img.shields.io/badge/Urho3D-1E1E1E?style=for-the-badge" alt="Urho3D" />
+      <img src="https://img.shields.io/badge/Unreal_Engine-1E1E1E?style=for-the-badge&amp;logo=unrealengine&amp;logoColor=white" alt="Unreal Engine" />
     </td>
   </tr>
   <tr>
     <td><b>Tools</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Linux-1E1E1E?style=for-the-badge&logo=linux&logoColor=FCC624" />
-      <img src="https://img.shields.io/badge/Bash-1E1E1E?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
-      <img src="https://img.shields.io/badge/CMake-1E1E1E?style=for-the-badge&logo=cmake&logoColor=064F8C" />
-      <img src="https://img.shields.io/badge/Git-1E1E1E?style=for-the-badge&logo=git&logoColor=F05033" />
-      <img src="https://img.shields.io/badge/Visual_Studio-1E1E1E?style=for-the-badge&logo=visualstudio&logoColor=5C2D91" />
+      <img src="https://img.shields.io/badge/Linux-1E1E1E?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" alt="Linux" />
+      <img src="https://img.shields.io/badge/Bash-1E1E1E?style=for-the-badge&amp;logo=gnubash&amp;logoColor=4EAA25" alt="Bash" />
+      <img src="https://img.shields.io/badge/CMake-1E1E1E?style=for-the-badge&amp;logo=cmake&amp;logoColor=064F8C" alt="CMake" />
+      <img src="https://img.shields.io/badge/Git-1E1E1E?style=for-the-badge&amp;logo=git&amp;logoColor=F05033" alt="Git" />
+      <img src="https://img.shields.io/badge/Visual_Studio-1E1E1E?style=for-the-badge&amp;logo=visualstudio&amp;logoColor=5C2D91" alt="Visual Studio" />
     </td>
   </tr>
 </table>
 
-<br/>
-
-### Projects
-
-| Project | Description | Stack |
-|:--|:--|:--|
-| [**Space Arcade**](https://github.com/boshinomikoto/CosmoRunnerSFML) | 2D arcade space shooter | `C++` `SFML` |
-| [**Scene Viewer**](https://github.com/boshinomikoto/MDLViewer) | Static 3D scene viewer | `C++` `Urho3D` |
-| [**sv**](https://github.com/boshinomikoto/REPO_NAME) | Cross-platform console shell | `C` |
-
-<br/>
-
 ### GitHub Activity
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=boshinomikoto&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=boshinomikoto&layout=compact&hide_border=true&langs_count=6&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=boshinomikoto&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF" alt="GitHub activity statistics" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=boshinomikoto&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" alt="Top languages by repository size" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=boshinomikoto&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&stroke=30363D" />
+  <img src="https://streak-stats.demolab.com/?user=boshinomikoto&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakNum=C9D1D9&amp;sideNums=C9D1D9&amp;currStreakLabel=58A6FF&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D" alt="GitHub contribution streak" />
 </p>
