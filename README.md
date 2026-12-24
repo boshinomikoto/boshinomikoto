@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=34&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=60&lines=Reinhard;C+%2F+C%2B%2B+%2F+C%23+Developer;Linux+%26+Networking" alt="REINHARD" />
 </p>
 <p align="center">
-  <b>C · C++ · C# Developer</b><br/>
+  <b>C · C++ · Go Developer</b><br/>
   Software development · Linux · Networking · Game development
 </p>
 <p align="center">
