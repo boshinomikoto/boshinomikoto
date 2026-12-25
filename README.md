@@ -26,39 +26,42 @@ Outside of class, I build tools and apps for Linux and make games in C++. Some o
 
 ## Tech stack
 
-**Languages**
-
-<p>
-  <img height="40" src="assets/stack/go.svg" alt="Go" />
-  <img height="40" src="assets/stack/c.svg" alt="C" />
-  <img height="40" src="assets/stack/cpp.svg" alt="C++" />
-  <img height="40" src="assets/stack/csharp.svg" alt="C#" />
-  <img height="40" src="assets/stack/python.svg" alt="Python" />
-</p>
-
-**Libraries & engines**
-
-<p>
-  <img height="40" src="assets/stack/sfml.svg" alt="SFML" />
-  <img height="40" src="assets/stack/urho3d.svg" alt="Urho3D" />
-  <img height="40" src="assets/stack/unreal_engine.svg" alt="Unreal Engine" />
-</p>
-
-**Databases**
-
-<p>
-  <img height="40" src="assets/stack/mysql.svg" alt="MySQL" />
-</p>
-
-**Tools**
-
-<p>
-  <img height="40" src="assets/stack/linux.svg" alt="Linux" />
-  <img height="40" src="assets/stack/bash.svg" alt="Bash" />
-  <img height="40" src="assets/stack/cmake.svg" alt="CMake" />
-  <img height="40" src="assets/stack/git.svg" alt="Git" />
-  <img height="40" src="assets/stack/visual_studio.svg" alt="Visual Studio" />
-</p>
+<table>
+  <tr>
+    <th scope="row" align="left" valign="middle">Languages</th>
+    <td valign="middle">
+      <img height="34" src="assets/stack/go.svg" alt="Go" />
+      <img height="34" src="assets/stack/c.svg" alt="C" />
+      <img height="34" src="assets/stack/cpp.svg" alt="C++" />
+      <img height="34" src="assets/stack/csharp.svg" alt="C#" />
+      <img height="34" src="assets/stack/python.svg" alt="Python" />
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left" valign="middle">Libraries &amp; engines</th>
+    <td valign="middle">
+      <img height="34" src="assets/stack/sfml.svg" alt="SFML" />
+      <img height="34" src="assets/stack/urho3d.svg" alt="Urho3D" />
+      <img height="34" src="assets/stack/unreal_engine.svg" alt="Unreal Engine" />
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left" valign="middle">Databases</th>
+    <td valign="middle">
+      <img height="34" src="assets/stack/mysql.svg" alt="MySQL" />
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" align="left" valign="middle">Tools</th>
+    <td valign="middle">
+      <img height="34" src="assets/stack/linux.svg" alt="Linux" />
+      <img height="34" src="assets/stack/bash.svg" alt="Bash" />
+      <img height="34" src="assets/stack/cmake.svg" alt="CMake" />
+      <img height="34" src="assets/stack/git.svg" alt="Git" />
+      <img height="34" src="assets/stack/visual_studio.svg" alt="Visual Studio" />
+    </td>
+  </tr>
+</table>
 
 ## GitHub stats
 
