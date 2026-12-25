@@ -5,19 +5,19 @@
 @media(prefers-reduced-motion:no-preference){.reveal{animation:draw 8s cubic-bezier(.22,.6,.32,1) infinite;transform-origin:35px 0}}
 </style>
 <defs><clipPath id="draw"><rect class="reveal" x="35" y="54" width="890" height="18"/></clipPath></defs>
-<rect width="960" height="163" fill="#0c2033"/>
-<g font-family="monospace" fill="#c4d9df"><text x="35" y="34" font-size="16">Languages / public repositories</text>
+<rect width="960" height="163" fill="#101421"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#c4d9df"><text x="35" y="34" font-size="23">Languages / public repositories</text>
 <rect x="35" y="54" width="890" height="18" fill="#182f40"/>
-<rect clip-path="url(#draw)" x="35.000" y="54" width="727.157" height="18" fill="#aad7e3"/>
-<rect x="35" y="95" width="10" height="10" fill="#aad7e3"/><text x="54" y="105" font-size="14">C++  81.7%</text>
-<rect clip-path="url(#draw)" x="762.157" y="54" width="118.116" height="18" fill="#83b5ce"/>
-<rect x="332" y="95" width="10" height="10" fill="#83b5ce"/><text x="351" y="105" font-size="14">C#  13.3%</text>
-<rect clip-path="url(#draw)" x="880.274" y="54" width="19.194" height="18" fill="#629cbd"/>
-<rect x="629" y="95" width="10" height="10" fill="#629cbd"/><text x="648" y="105" font-size="14">C  2.2%</text>
-<rect clip-path="url(#draw)" x="899.468" y="54" width="9.109" height="18" fill="#507f9d"/>
-<rect x="35" y="124" width="10" height="10" fill="#507f9d"/><text x="54" y="134" font-size="14">Go  1.0%</text>
-<rect clip-path="url(#draw)" x="908.576" y="54" width="6.075" height="18" fill="#42667e"/>
-<rect x="332" y="124" width="10" height="10" fill="#42667e"/><text x="351" y="134" font-size="14">Mermaid  0.7%</text>
-<rect clip-path="url(#draw)" x="914.651" y="54" width="10.349" height="18" fill="#314e65"/>
-<rect x="629" y="124" width="10" height="10" fill="#314e65"/><text x="648" y="134" font-size="14">Other  1.2%</text>
+<rect clip-path="url(#draw)" x="35.000" y="54" width="723.730" height="18" fill="#aad7e3"/>
+<rect x="35" y="95" width="10" height="10" fill="#aad7e3"/><text x="54" y="105" font-size="19">C++  81.3%</text>
+<rect clip-path="url(#draw)" x="758.730" y="54" width="117.560" height="18" fill="#83b5ce"/>
+<rect x="332" y="95" width="10" height="10" fill="#83b5ce"/><text x="351" y="105" font-size="19">C#  13.2%</text>
+<rect clip-path="url(#draw)" x="876.290" y="54" width="19.103" height="18" fill="#629cbd"/>
+<rect x="629" y="95" width="10" height="10" fill="#629cbd"/><text x="648" y="105" font-size="19">C  2.1%</text>
+<rect clip-path="url(#draw)" x="895.393" y="54" width="9.066" height="18" fill="#507f9d"/>
+<rect x="35" y="124" width="10" height="10" fill="#507f9d"/><text x="54" y="134" font-size="19">Go  1.0%</text>
+<rect clip-path="url(#draw)" x="904.459" y="54" width="7.864" height="18" fill="#42667e"/>
+<rect x="332" y="124" width="10" height="10" fill="#42667e"/><text x="351" y="134" font-size="19">Python  0.9%</text>
+<rect clip-path="url(#draw)" x="912.323" y="54" width="12.677" height="18" fill="#314e65"/>
+<rect x="629" y="124" width="10" height="10" fill="#314e65"/><text x="648" y="134" font-size="19">Other  1.4%</text>
 </g></svg>

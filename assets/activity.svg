@@ -9,796 +9,798 @@
 .roof {animation:ink 10s linear var(--delay) infinite}
 }
 </style>
-<defs><pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#21445c"/><path d="M0 4 4 0" stroke="#99c2ce" stroke-width=".8"/></pattern></defs>
-<rect width="960" height="239" fill="#0c2033"/>
+
+<rect width="960" height="239" fill="#101421"/>
+<text x="35" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="23" fill="#e1f0fa">Contribution activity</text>
 <g stroke-linejoin="round" stroke-width=".8">
-<g transform="translate(871 63.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:0.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(855 65.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(839 66.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(823 67.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(807 69.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<g transform="translate(871 63.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:0.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(855 65.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(839 66.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(823 67.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(807 69.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(791 70.55)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-0.962s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(775 71.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(759 73.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(743 74.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(727 75.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(711 77.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(695 78.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(679 80.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(663 81.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(647 82.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-0.962s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(775 71.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(759 73.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(743 74.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(727 75.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(711 77.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(695 78.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(679 80.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(663 81.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(647 82.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(631 84.05)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-2.885s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(615 85.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(599 86.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(583 88.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(567 89.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(551 90.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-2.885s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(615 85.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(599 86.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(583 88.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(567 89.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(551 90.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(535 92.15)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(519 93.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(503 94.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(487 96.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(519 93.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(503 94.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(487 96.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(471 97.55)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.808s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(455 98.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(439 100.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.808s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(455 98.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(439 100.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(423 101.60)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-5.385s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(407 102.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(391 104.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(375 105.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(359 107.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(343 108.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(327 109.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(311 111.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(295 112.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(279 113.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(263 115.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(247 116.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(231 117.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(215 119.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(199 120.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(183 121.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(167 123.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-5.385s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(407 102.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(391 104.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(375 105.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(359 107.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(343 108.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(327 109.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(311 111.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(295 112.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(279 113.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(263 115.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(247 116.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(231 117.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(215 119.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(199 120.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(183 121.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(167 123.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(151 124.55)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-8.654s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(135 125.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(119 127.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(103 128.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-8.654s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(135 125.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(119 127.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(103 128.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(87 129.95)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-9.423s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
-<g transform="translate(71 131.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(55 132.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(39 134.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-9.423s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
+<g transform="translate(71 131.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(55 132.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(39 134.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(877 71.80)" stroke="#bad2da">
-<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#81a9bc;--delay:0.000s" d="M0 -12l13-1 5 6-13 1Z" fill="#81a9bc"/></g>
-<g transform="translate(861 73.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(845 74.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#529cd0;--delay:0.000s" d="M0 -12l13-1 5 6-13 1Z" fill="#529cd0"/></g>
+<g transform="translate(861 73.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(845 74.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(829 75.85)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-0.577s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(813 77.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(797 78.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(781 79.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(765 81.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(749 82.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(733 83.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(717 85.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(701 86.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(685 88.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(669 89.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(653 90.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(637 92.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(621 93.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(605 94.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(589 96.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(573 97.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(557 98.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-0.577s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(813 77.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(797 78.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(781 79.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(765 81.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(749 82.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(733 83.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(717 85.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(701 86.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(685 88.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(669 89.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(653 90.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(637 92.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(621 93.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(605 94.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(589 96.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(573 97.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(557 98.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(541 100.15)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-4.038s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
-<g transform="translate(525 101.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(509 102.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(493 104.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(477 105.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(461 106.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-4.038s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
+<g transform="translate(525 101.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(509 102.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(493 104.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(477 105.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(461 106.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(445 108.25)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-5.192s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-5.192s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
 <g transform="translate(429 109.60)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-5.385s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(413 110.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(397 112.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(381 113.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(365 115.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(349 116.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(333 117.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(317 119.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(301 120.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(285 121.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(269 123.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(253 124.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(237 125.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(221 127.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(205 128.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(189 129.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(173 131.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-5.385s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(413 110.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(397 112.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(381 113.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(365 115.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(349 116.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(333 117.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(317 119.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(301 120.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(285 121.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(269 123.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(253 124.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(237 125.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(221 127.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(205 128.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(189 129.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(173 131.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(157 132.55)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-8.654s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
-<g transform="translate(141 133.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(125 135.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(109 136.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(93 137.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(77 139.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(61 140.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(45 142.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(883 79.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:0.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(867 81.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(851 82.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(835 83.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(819 85.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(803 86.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(787 87.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(771 89.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(755 90.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(739 91.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(723 93.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(707 94.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(691 96.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(675 97.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(659 98.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-8.654s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
+<g transform="translate(141 133.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(125 135.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(109 136.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(93 137.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(77 139.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(61 140.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(45 142.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(883 79.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:0.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(867 81.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(851 82.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(835 83.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(819 85.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(803 86.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(787 87.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(771 89.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(755 90.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(739 91.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(723 93.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(707 94.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(691 96.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(675 97.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(659 98.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(643 100.05)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-2.885s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(627 101.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(611 102.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(595 104.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(579 105.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-2.885s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(627 101.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(611 102.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(595 104.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(579 105.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(563 106.80)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-3.846s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-3.846s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
 <g transform="translate(547 108.15)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
 <g transform="translate(531 109.50)" stroke="#bad2da">
-<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#81a9bc;--delay:-4.231s" d="M0 -12l13-1 5 6-13 1Z" fill="#81a9bc"/></g>
-<g transform="translate(515 110.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(499 112.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(483 113.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(467 114.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(451 116.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(435 117.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(419 118.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(403 120.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(387 121.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#529cd0;--delay:-4.231s" d="M0 -12l13-1 5 6-13 1Z" fill="#529cd0"/></g>
+<g transform="translate(515 110.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(499 112.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(483 113.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(467 114.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(451 116.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(435 117.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(419 118.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(403 120.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(387 121.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(371 123.00)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-6.154s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(355 124.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(339 125.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(323 127.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(307 128.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(291 129.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(275 131.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(259 132.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(243 133.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(227 135.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(211 136.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(195 137.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(179 139.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(163 140.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(147 141.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(131 143.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(115 144.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(99 145.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(83 147.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(67 148.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(51 150.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(889 87.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:0.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(873 89.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-6.154s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(355 124.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(339 125.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(323 127.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(307 128.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(291 129.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(275 131.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(259 132.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(243 133.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(227 135.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(211 136.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(195 137.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(179 139.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(163 140.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(147 141.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(131 143.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(115 144.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(99 145.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(83 147.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(67 148.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(51 150.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(889 87.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:0.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(873 89.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(857 90.50)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-0.385s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(841 91.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(825 93.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(809 94.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(793 95.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(777 97.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(761 98.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(745 99.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(729 101.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(713 102.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(697 104.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(681 105.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(665 106.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(649 108.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(633 109.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(617 110.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(601 112.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(585 113.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(569 114.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-0.385s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(841 91.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(825 93.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(809 94.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(793 95.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(777 97.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(761 98.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(745 99.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(729 101.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(713 102.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(697 104.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(681 105.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(665 106.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(649 108.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(633 109.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(617 110.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(601 112.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(585 113.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(569 114.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(553 116.15)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
 <g transform="translate(537 117.50)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.231s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(521 118.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(505 120.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(489 121.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(473 122.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.231s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(521 118.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(505 120.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(489 121.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(473 122.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(457 124.25)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-5.192s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
-<g transform="translate(441 125.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-5.192s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
+<g transform="translate(441 125.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(425 126.95)" stroke="#bad2da">
-<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#81a9bc;--delay:-5.577s" d="M0 -12l13-1 5 6-13 1Z" fill="#81a9bc"/></g>
+<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#529cd0;--delay:-5.577s" d="M0 -12l13-1 5 6-13 1Z" fill="#529cd0"/></g>
 <g transform="translate(409 128.30)" stroke="#bad2da">
-<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#81a9bc;--delay:-5.769s" d="M0 -12l13-1 5 6-13 1Z" fill="#81a9bc"/></g>
-<g transform="translate(393 129.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(377 131.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(361 132.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(345 133.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(329 135.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(313 136.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(297 137.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(281 139.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(265 140.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(249 141.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(233 143.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(217 144.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#529cd0;--delay:-5.769s" d="M0 -12l13-1 5 6-13 1Z" fill="#529cd0"/></g>
+<g transform="translate(393 129.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(377 131.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(361 132.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(345 133.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(329 135.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(313 136.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(297 137.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(281 139.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(265 140.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(249 141.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(233 143.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(217 144.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(201 145.85)" stroke="#bad2da">
-<path d="M0 -34l5 6v34l-5-6Z" fill="#25435a"/><path d="M5 -28l13-1v34L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#d4e6e7;--delay:-8.269s" d="M0 -34l13-1 5 6-13 1Z" fill="#d4e6e7"/></g>
-<g transform="translate(185 147.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(169 148.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(153 149.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(137 151.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(121 152.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(105 153.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(89 155.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(73 156.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(57 158.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -34l5 6v34l-5-6Z" fill="#25435a"/><path d="M5 -28l13-1v34L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#adf1ff;--delay:-8.269s" d="M0 -34l13-1 5 6-13 1Z" fill="#adf1ff"/></g>
+<g transform="translate(185 147.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(169 148.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(153 149.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(137 151.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(121 152.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(105 153.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(89 155.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(73 156.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(57 158.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(895 95.80)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:0.000s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
-<g transform="translate(879 97.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(863 98.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(847 99.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(831 101.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(815 102.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(799 103.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(783 105.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(767 106.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(751 107.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(735 109.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(719 110.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(703 112.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(687 113.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(671 114.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(655 116.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:0.000s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
+<g transform="translate(879 97.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(863 98.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(847 99.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(831 101.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(815 102.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(799 103.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(783 105.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(767 106.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(751 107.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(735 109.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(719 110.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(703 112.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(687 113.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(671 114.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(655 116.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(639 117.40)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-3.077s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(623 118.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(607 120.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(591 121.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(575 122.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-3.077s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(623 118.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(607 120.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(591 121.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(575 122.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(559 124.15)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(543 125.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(543 125.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(527 126.85)" stroke="#bad2da">
-<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#81a9bc;--delay:-4.423s" d="M0 -12l13-1 5 6-13 1Z" fill="#81a9bc"/></g>
-<g transform="translate(511 128.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(495 129.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(479 130.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#529cd0;--delay:-4.423s" d="M0 -12l13-1 5 6-13 1Z" fill="#529cd0"/></g>
+<g transform="translate(511 128.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(495 129.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(479 130.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(463 132.25)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-5.192s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(447 133.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(431 134.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(415 136.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(399 137.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(383 139.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(367 140.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(351 141.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(335 143.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(319 144.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(303 145.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(287 147.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(271 148.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(255 149.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(239 151.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(223 152.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(207 153.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-5.192s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(447 133.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(431 134.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(415 136.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(399 137.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(383 139.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(367 140.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(351 141.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(335 143.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(319 144.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(303 145.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(287 147.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(271 148.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(255 149.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(239 151.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(223 152.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(207 153.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(191 155.20)" stroke="#bad2da">
-<path d="M0 -34l5 6v34l-5-6Z" fill="#25435a"/><path d="M5 -28l13-1v34L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#d4e6e7;--delay:-8.462s" d="M0 -34l13-1 5 6-13 1Z" fill="#d4e6e7"/></g>
-<g transform="translate(175 156.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -34l5 6v34l-5-6Z" fill="#25435a"/><path d="M5 -28l13-1v34L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#adf1ff;--delay:-8.462s" d="M0 -34l13-1 5 6-13 1Z" fill="#adf1ff"/></g>
+<g transform="translate(175 156.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(159 157.90)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-8.846s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
-<g transform="translate(143 159.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(127 160.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(111 161.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(95 163.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(79 164.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(63 166.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(901 103.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:0.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(885 105.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-8.846s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
+<g transform="translate(143 159.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(127 160.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(111 161.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(95 163.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(79 164.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(63 166.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(901 103.80)" stroke="#bad2da">
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:0.000s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(885 105.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(869 106.50)" stroke="#bad2da">
-<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#81a9bc;--delay:-0.385s" d="M0 -12l13-1 5 6-13 1Z" fill="#81a9bc"/></g>
+<path d="M0 -12l5 6v12l-5-6Z" fill="#25435a"/><path d="M5 -6l13-1v12L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#529cd0;--delay:-0.385s" d="M0 -12l13-1 5 6-13 1Z" fill="#529cd0"/></g>
 <g transform="translate(853 107.85)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-0.577s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
-<g transform="translate(837 109.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(821 110.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-0.577s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
+<g transform="translate(837 109.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(821 110.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(805 111.90)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-1.154s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-1.154s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
 <g transform="translate(789 113.25)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-1.346s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(773 114.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(757 115.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-1.346s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(773 114.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(757 115.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(741 117.30)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-1.923s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(725 118.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-1.923s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(725 118.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(709 120.00)" stroke="#bad2da">
-<path d="M0 -34l5 6v34l-5-6Z" fill="#25435a"/><path d="M5 -28l13-1v34L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#d4e6e7;--delay:-2.308s" d="M0 -34l13-1 5 6-13 1Z" fill="#d4e6e7"/></g>
-<g transform="translate(693 121.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(677 122.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(661 124.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(645 125.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -34l5 6v34l-5-6Z" fill="#25435a"/><path d="M5 -28l13-1v34L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#adf1ff;--delay:-2.308s" d="M0 -34l13-1 5 6-13 1Z" fill="#adf1ff"/></g>
+<g transform="translate(693 121.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(677 122.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(661 124.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(645 125.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(629 126.75)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-3.269s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(613 128.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(597 129.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(581 130.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-3.269s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(613 128.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(597 129.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(581 130.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(565 132.15)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.038s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
 <g transform="translate(549 133.50)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.231s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.231s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
 <g transform="translate(533 134.85)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-4.423s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
-<g transform="translate(517 136.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(501 137.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(485 138.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(469 140.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(453 141.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(437 142.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(421 144.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(405 145.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(389 147.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(373 148.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(357 149.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(341 151.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(325 152.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(309 153.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(293 155.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(277 156.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(261 157.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(245 159.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(229 160.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(213 161.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(197 163.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(181 164.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(165 165.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(149 167.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(133 168.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(117 169.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(101 171.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(85 172.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(69 174.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(891 113.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-4.423s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
+<g transform="translate(517 136.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(501 137.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(485 138.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(469 140.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(453 141.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(437 142.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(421 144.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(405 145.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(389 147.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(373 148.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(357 149.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(341 151.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(325 152.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(309 153.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(293 155.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(277 156.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(261 157.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(245 159.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(229 160.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(213 161.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(197 163.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(181 164.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(165 165.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(149 167.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(133 168.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(117 169.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(101 171.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(85 172.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(69 174.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(891 113.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(875 114.50)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-0.385s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(859 115.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(843 117.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-0.385s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(859 115.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(843 117.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-0.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(827 118.55)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-0.962s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(811 119.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(795 121.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(779 122.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(763 123.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(747 125.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(731 126.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-0.962s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(811 119.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(795 121.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(779 122.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(763 123.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(747 125.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-1.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(731 126.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(715 128.00)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-2.308s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-2.308s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
 <g transform="translate(699 129.35)" stroke="#bad2da">
-<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#a7cbd6;--delay:-2.500s" d="M0 -21l13-1 5 6-13 1Z" fill="#a7cbd6"/></g>
+<path d="M0 -21l5 6v21l-5-6Z" fill="#25435a"/><path d="M5 -15l13-1v21L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#7bcaef;--delay:-2.500s" d="M0 -21l13-1 5 6-13 1Z" fill="#7bcaef"/></g>
 <g transform="translate(683 130.70)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-2.692s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(667 132.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(651 133.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(635 134.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(619 136.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(603 137.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(587 138.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(571 140.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.038s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(555 141.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-2.692s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(667 132.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-2.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(651 133.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(635 134.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(619 136.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(603 137.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(587 138.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-3.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(571 140.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.038s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(555 141.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(539 142.85)" stroke="#bad2da">
-<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#557f97;--delay:-4.423s" d="M0 -5l13-1 5 6-13 1Z" fill="#557f97"/></g>
-<g transform="translate(523 144.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(507 145.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(491 146.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(475 148.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.192s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(459 149.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(443 150.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(427 152.30)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(411 153.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(395 155.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(379 156.35)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(363 157.70)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(347 159.05)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(331 160.40)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(315 161.75)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(299 163.10)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(283 164.45)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(267 165.80)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(251 167.15)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(235 168.50)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(219 169.85)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(203 171.20)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(187 172.55)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(171 173.90)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(155 175.25)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(139 176.60)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(123 177.95)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
+<path d="M0 -5l5 6v5l-5-6Z" fill="#25435a"/><path d="M5 1l13-1v5L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#4178a6;--delay:-4.423s" d="M0 -5l13-1 5 6-13 1Z" fill="#4178a6"/></g>
+<g transform="translate(523 144.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.615s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(507 145.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-4.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(491 146.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(475 148.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.192s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(459 149.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.385s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(443 150.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.577s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(427 152.30)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.769s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(411 153.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-5.962s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(395 155.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.154s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(379 156.35)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.346s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(363 157.70)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.538s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(347 159.05)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.731s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(331 160.40)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-6.923s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(315 161.75)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.115s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(299 163.10)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.308s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(283 164.45)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.500s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(267 165.80)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.692s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(251 167.15)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-7.885s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(235 168.50)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.077s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(219 169.85)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.269s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(203 171.20)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.462s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(187 172.55)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.654s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(171 173.90)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-8.846s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(155 175.25)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.038s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(139 176.60)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.231s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(123 177.95)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.423s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
 <g transform="translate(107 179.30)" stroke="#bad2da">
-<path d="M0 -34l5 6v34l-5-6Z" fill="#25435a"/><path d="M5 -28l13-1v34L5 6Z" fill="url(#hatch)"/>
-<path class="roof" style="--tone:#d4e6e7;--delay:-9.615s" d="M0 -34l13-1 5 6-13 1Z" fill="#d4e6e7"/></g>
-<g transform="translate(91 180.65)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-<g transform="translate(75 182.00)" stroke="#4a697b">
-<path class="roof" style="--tone:#102638;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#102638"/></g>
-</g><g class="scanner" fill="none" stroke="#84d5ef" stroke-width="1.5"><path d="m34 127 3 4 4-5m39 66 5 5 4-6"/></g><path d="M35 203h890" stroke="#547286"/><g fill="#bfd1d8" font-family="monospace" font-size="12"><text x="35" y="224">2025-12-21</text><text x="925" y="224" text-anchor="end">2026-12-25</text></g></svg>
+<path d="M0 -34l5 6v34l-5-6Z" fill="#25435a"/><path d="M5 -28l13-1v34L5 6Z" fill="#27609d"/>
+<path class="roof" style="--tone:#adf1ff;--delay:-9.615s" d="M0 -34l13-1 5 6-13 1Z" fill="#adf1ff"/></g>
+<g transform="translate(91 180.65)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-9.808s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+<g transform="translate(75 182.00)" stroke="#21364c">
+<path class="roof" style="--tone:#15283d;--delay:-10.000s" d="M0 0l13-1 5 6-13 1Z" fill="#15283d"/></g>
+</g><g class="scanner" fill="none" stroke="#84d5ef" stroke-width="1.5"><path d="m34 127 3 4 4-5m39 66 5 5 4-6"/></g><path d="M35 203h890" stroke="#547286"/><g fill="#bfd1d8" font-family="monospace" font-size="16"><text x="35" y="224">2025-12-21</text><text x="925" y="224" text-anchor="end">2026-12-25</text></g></svg>

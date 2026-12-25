@@ -44,8 +44,8 @@ def render(languages):
 @media(prefers-reduced-motion:no-preference){.reveal{animation:draw 8s cubic-bezier(.22,.6,.32,1) infinite;transform-origin:35px 0}}
 </style>
 <defs><clipPath id="draw"><rect class="reveal" x="35" y="54" width="890" height="18"/></clipPath></defs>
-<rect width="960" height="163" fill="#0c2033"/>
-<g font-family="monospace" fill="#c4d9df"><text x="35" y="34" font-size="16">Languages / public repositories</text>
+<rect width="960" height="163" fill="#101421"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#c4d9df"><text x="35" y="34" font-size="23">Languages / public repositories</text>
 <rect x="35" y="54" width="890" height="18" fill="#182f40"/>''']
     x = 35
     for index, (name, count) in enumerate(ranked):
@@ -53,7 +53,7 @@ def render(languages):
         color = COLORS[index]
         label_x, label_y = 35 + (index % 3) * 297, 105 + (index // 3) * 29
         parts.append(f'<rect clip-path="url(#draw)" x="{x:.3f}" y="54" width="{width:.3f}" height="18" fill="{color}"/>')
-        parts.append(f'<rect x="{label_x}" y="{label_y-10}" width="10" height="10" fill="{color}"/><text x="{label_x+19}" y="{label_y}" font-size="14">{escape(name)}  {100*count/total:.1f}%</text>')
+        parts.append(f'<rect x="{label_x}" y="{label_y-10}" width="10" height="10" fill="{color}"/><text x="{label_x+19}" y="{label_y}" font-size="19">{escape(name)}  {100*count/total:.1f}%</text>')
         x += width
     if not ranked:
         parts.append('<text x="35" y="105">No public language data</text>')
